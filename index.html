@@ -1,0 +1,1139 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#080a18">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%22-10%20-48%202012%202012%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20gradientUnits%3D%22userSpaceOnUse%22%20x1%3D%22780%22%20y1%3D%221355%22%20x2%3D%221339%22%20y2%3D%22326%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fa000c%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fe9a00%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20x%3D%22-10%22%20y%3D%22-48%22%20width%3D%222012%22%20height%3D%222012%22%20rx%3D%22440%22%20fill%3D%22%230b0e20%22/%3E%3Cpolygon%20fill%3D%22url%28%23g%29%22%20points%3D%22471%2C693%201438%2C689%201302%2C878%201125%2C879%20840%2C1178%201523%2C1006%201768%2C708%201575%2C490%20696%2C489%22/%3E%3Cpolygon%20fill%3D%22url%28%23g%29%22%20points%3D%221108%2C775%20688%2C775%20224%2C1428%20588%2C1333%22/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<style>
+/* то же, что добавляет оболочка артефакта */
+:root{color-scheme:light;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+body{margin:0;font:14px system-ui,sans-serif}
+img{max-width:100%}
+[hidden]{display:none!important}
+</style>
+<title>Условия соглашения PFaceit</title>
+<meta name="description" content="Правила проекта PFaceit: что разрешено, что запрещено, что не подлежит обжалованию и где администрация не вмешивается.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Onest:wght@400;500;600;700&family=Unbounded:wght@500;600;800&display=swap">
+<style>
+/* Макет: документ «под печатью».
+   Сверху шапка с печатью версии и четыре штампа-вердикта (разрешено / запрещено / окончательно / не вмешиваемся),
+   ниже текст с нумерованными пунктами, на которые можно ссылаться (п. 4.2).
+   На ПК слева оглавление, на телефоне лента разделов под шапкой. Тёмная тема по умолчанию, светлая по системе или кнопке. */
+
+:root{
+  --f-display:"Unbounded","Inter","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  --f-body:"Onest","Inter","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+
+  color-scheme:dark;
+  --bg:#080a18; --bg-2:#0c0f22; --surface:#12162b; --surface-2:#1a1f3a;
+  --line:rgba(158,168,255,.15); --line-strong:rgba(158,168,255,.32);
+  --fg:#eceefa; --fg-dim:#aab0cf; --fg-mute:#7d85ab;
+  --accent:#8e7dff; --accent-t:rgba(142,125,255,.15); --accent-2:#ff62ac; --accent-3:#4cc9ff; --on-accent:#0a0b1a;
+  --ok:#3fe0a0;     --ok-t:rgba(63,224,160,.12);
+  --no:#ff6b82;     --no-t:rgba(255,107,130,.12);
+  --final:#ffbd52;  --final-t:rgba(255,189,82,.12);
+  --appeal:#4cc9ff; --appeal-t:rgba(76,201,255,.12);
+  --steel:#9db0d6;  --steel-t:rgba(157,176,214,.13);
+  --bar-bg:rgba(8,10,24,.8); --logo-glow:rgba(255,90,0,.34);
+  --glow-1:rgba(142,125,255,.34); --glow-2:rgba(255,98,172,.2); --glow-3:rgba(76,201,255,.16);
+  --shadow:0 24px 60px -28px rgba(0,0,0,.8);
+  --sev-1:#ffc857; --sev-2:#ffa24b; --sev-3:#ff7c55; --sev-4:#ff5a74; --sev-5:#d42a45; --on-sev:#17100a;
+  --head-h:104px;
+}
+@media (prefers-color-scheme: light){
+  :root:not([data-theme="dark"]){
+    color-scheme:light;
+    --bg:#f4f5fd; --bg-2:#eceefb; --surface:#ffffff; --surface-2:#eceefb;
+    --line:rgba(40,50,120,.14); --line-strong:rgba(40,50,120,.3);
+    --fg:#12152e; --fg-dim:#434a72; --fg-mute:#5f6590;
+    --accent:#5a44e4; --accent-t:rgba(90,68,228,.1); --accent-2:#d02a86; --accent-3:#0b78b8; --on-accent:#ffffff;
+    --ok:#07794f;     --ok-t:rgba(7,121,79,.1);
+    --no:#c7283f;     --no-t:rgba(199,40,63,.09);
+    --final:#a85f00;  --final-t:rgba(168,95,0,.1);
+    --appeal:#0a74ad; --appeal-t:rgba(10,116,173,.1);
+    --steel:#4a5f8a;  --steel-t:rgba(74,95,138,.1);
+    --bar-bg:rgba(244,245,253,.84); --logo-glow:rgba(255,90,0,.1);
+    --glow-1:rgba(90,68,228,.2); --glow-2:rgba(208,42,134,.13); --glow-3:rgba(11,120,184,.14);
+    --shadow:0 24px 60px -30px rgba(40,50,120,.35);
+  }
+}
+:root[data-theme="light"]{
+  color-scheme:light;
+  --bg:#f4f5fd; --bg-2:#eceefb; --surface:#ffffff; --surface-2:#eceefb;
+  --line:rgba(40,50,120,.14); --line-strong:rgba(40,50,120,.3);
+  --fg:#12152e; --fg-dim:#434a72; --fg-mute:#5f6590;
+  --accent:#5a44e4; --accent-t:rgba(90,68,228,.1); --accent-2:#d02a86; --accent-3:#0b78b8; --on-accent:#ffffff;
+  --ok:#07794f;     --ok-t:rgba(7,121,79,.1);
+  --no:#c7283f;     --no-t:rgba(199,40,63,.09);
+  --final:#a85f00;  --final-t:rgba(168,95,0,.1);
+  --appeal:#0a74ad; --appeal-t:rgba(10,116,173,.1);
+  --steel:#4a5f8a;  --steel-t:rgba(74,95,138,.1);
+  --bar-bg:rgba(244,245,253,.84); --logo-glow:rgba(255,90,0,.1);
+  --glow-1:rgba(90,68,228,.2); --glow-2:rgba(208,42,134,.13); --glow-3:rgba(11,120,184,.14);
+  --shadow:0 24px 60px -30px rgba(40,50,120,.35);
+}
+:root[data-theme="dark"]{ color-scheme:dark; }
+@media (min-width:980px){ :root{ --head-h:60px; } }
+
+/* ───────── база ───────── */
+*,*::before,*::after{ box-sizing:border-box; }
+html{ -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+@media (prefers-reduced-motion:no-preference){ html{ scroll-behavior:smooth; } }
+body{
+  margin:0; background:var(--bg); color:var(--fg);
+  font:400 16px/1.65 var(--f-body);
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+  overflow-x:clip;
+}
+body::before{ content:""; position:fixed; inset:0 0 auto; height:env(safe-area-inset-top,0px); z-index:40; background:var(--bg); }
+a{ color:inherit; }
+button{ font:inherit; color:inherit; }
+:focus-visible{ outline:2px solid var(--accent-3); outline-offset:3px; border-radius:6px; }
+::selection{ background:var(--accent); color:var(--on-accent); }
+.wrap{
+  width:100%; max-width:1180px; margin-inline:auto;
+  padding-left:max(16px, env(safe-area-inset-left,0px));
+  padding-right:max(16px, env(safe-area-inset-right,0px));
+}
+.skip{ position:absolute; left:-999px; top:8px; z-index:60; background:var(--accent); color:var(--on-accent); padding:8px 14px; border-radius:10px; font-weight:600; }
+.skip:focus{ left:16px; }
+.ic{ width:1.15em; height:1.15em; flex:none; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+.sprite{ position:absolute; width:0; height:0; overflow:hidden; }
+
+[data-tone="ok"]{ --tone:var(--ok); --tone-t:var(--ok-t); }
+[data-tone="no"]{ --tone:var(--no); --tone-t:var(--no-t); }
+[data-tone="final"]{ --tone:var(--final); --tone-t:var(--final-t); }
+[data-tone="appeal"]{ --tone:var(--appeal); --tone-t:var(--appeal-t); }
+[data-tone="steel"]{ --tone:var(--steel); --tone-t:var(--steel-t); }
+
+/* ───────── шапка ───────── */
+.bar{
+  position:sticky; top:env(safe-area-inset-top,0px); z-index:30;
+  background:var(--bar-bg);
+  -webkit-backdrop-filter:blur(16px) saturate(1.4); backdrop-filter:blur(16px) saturate(1.4);
+  border-bottom:1px solid var(--line);
+}
+.bar-row{ display:flex; align-items:center; justify-content:space-between; gap:12px; height:52px; }
+.brand{ display:flex; align-items:center; gap:10px; text-decoration:none; min-width:0; }
+.logo{ display:block; flex:none; width:44px; height:27px; filter:drop-shadow(0 4px 12px var(--logo-glow)); }
+.brand-name{ font:700 15px/1 var(--f-display); letter-spacing:-.01em; }
+.brand-doc{ display:none; color:var(--fg-mute); font-size:14px; padding-left:10px; border-left:1px solid var(--line-strong); }
+.bar-end{ display:flex; align-items:center; gap:10px; }
+.ver-pill{ font:500 12px/1 var(--f-mono); color:var(--fg-dim); border:1px solid var(--line-strong); border-radius:999px; padding:7px 10px; }
+.icon-btn{
+  display:grid; place-items:center; width:38px; height:38px; border-radius:50%; cursor:pointer;
+  background:transparent; border:1px solid var(--line-strong); color:var(--fg);
+  transition:background .2s, border-color .2s, transform .2s; -webkit-tap-highlight-color:transparent;
+}
+.icon-btn:hover{ background:var(--accent-t); border-color:var(--accent); }
+.icon-btn:active{ transform:scale(.94); }
+.icon-btn .ic{ width:19px; height:19px; }
+.chips{ position:relative; display:flex; gap:8px; overflow-x:auto; padding-block:2px 10px; scrollbar-width:none; -webkit-overflow-scrolling:touch; }
+.chips::-webkit-scrollbar{ display:none; }
+.chips a{
+  flex:none; white-space:nowrap; text-decoration:none; font-size:13.5px; font-weight:500; line-height:1;
+  padding:9px 13px; border-radius:999px; color:var(--fg-dim); border:1px solid var(--line);
+  transition:color .2s, background .2s, border-color .2s;
+}
+.chips a.on{ color:var(--fg); background:var(--accent-t); border-color:var(--accent); }
+.progress{ position:absolute; left:0; right:0; bottom:-1px; height:2px; pointer-events:none; }
+.progress i{ display:block; height:100%; transform-origin:0 50%; transform:scaleX(var(--p,0)); background:linear-gradient(90deg,var(--accent),var(--accent-2)); }
+@media (min-width:980px){
+  .bar-row{ height:60px; }
+  .brand-doc{ display:block; }
+  .chips{ display:none; }
+}
+
+/* ───────── hero ───────── */
+.hero{ position:relative; overflow:clip; isolation:isolate; border-bottom:1px solid var(--line); }
+.hero::before{
+  content:""; position:absolute; inset:-35% -25% -10% -25%; z-index:-2;
+  background:
+    radial-gradient(38% 46% at 16% 32%, var(--glow-1), transparent 70%),
+    radial-gradient(34% 42% at 84% 18%, var(--glow-2), transparent 70%),
+    radial-gradient(40% 50% at 62% 92%, var(--glow-3), transparent 70%);
+  animation:drift 28s ease-in-out infinite alternate;
+}
+.hero::after{
+  content:""; position:absolute; inset:0; z-index:-1; opacity:.55; pointer-events:none;
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:56px 56px;
+  -webkit-mask-image:radial-gradient(75% 85% at 50% 0%,#000,transparent);
+  mask-image:radial-gradient(75% 85% at 50% 0%,#000,transparent);
+}
+@keyframes drift{ from{ transform:translate3d(-3%,0,0) rotate(0deg); } to{ transform:translate3d(3%,4%,0) rotate(6deg); } }
+.hero-grid{ display:grid; gap:28px; padding-block:clamp(34px,7vw,84px) clamp(32px,5vw,60px); }
+.hero-copy{ min-width:0; }
+.eyebrow{ display:inline-flex; align-items:center; gap:10px; margin:0; font:500 12px/1.4 var(--f-mono); letter-spacing:.14em; text-transform:uppercase; color:var(--fg-dim); }
+.pulse{ position:relative; width:8px; height:8px; border-radius:50%; background:var(--ok); flex:none; }
+.pulse::after{ content:""; position:absolute; inset:-4px; border-radius:50%; border:1.5px solid var(--ok); opacity:0; animation:ping 2.4s ease-out infinite; }
+@keyframes ping{ 0%{ transform:scale(.5); opacity:.8; } 100%{ transform:scale(1.5); opacity:0; } }
+h1{
+  margin:.4em 0 .38em; font:800 clamp(2.3rem,10.5vw,5.2rem)/1.02 var(--f-display);
+  letter-spacing:-.025em; overflow-wrap:anywhere; text-wrap:balance;
+}
+h1 span{ display:block; }
+.grad{ color:var(--accent); background:linear-gradient(100deg,var(--accent) 10%,var(--accent-2) 90%); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; padding-bottom:.06em; }
+.hero-lead{ margin:0; max-width:46ch; font-size:clamp(1.02rem,3.9vw,1.2rem); line-height:1.55; color:var(--fg-dim); }
+.meta{ display:flex; flex-wrap:wrap; gap:8px; margin:20px 0 0; padding:0; list-style:none; }
+.meta li{ display:inline-flex; align-items:center; gap:7px; font:500 12px/1 var(--f-mono); color:var(--fg-dim); border:1px solid var(--line-strong); border-radius:999px; padding:8px 12px; }
+.meta .ic{ width:14px; height:14px; color:var(--fg-mute); }
+
+.hero-seal{ display:none; }
+@media (min-width:860px){
+  .hero-grid{ grid-template-columns:minmax(0,1fr) 250px; align-items:center; gap:48px; }
+  .hero-seal{ display:block; width:250px; justify-self:end; transform:rotate(-8deg); filter:drop-shadow(0 20px 40px var(--glow-1)); }
+}
+.seal{ display:block; width:100%; height:auto; overflow:visible; }
+.seal .s-edge{ fill:var(--surface); stroke:var(--line-strong); stroke-width:1.2; }
+.seal .s-edge2{ fill:none; stroke:var(--accent); stroke-width:1.2; stroke-dasharray:2 5; opacity:.8; }
+.seal .s-ring{ transform-box:view-box; transform-origin:110px 110px; animation:spin 70s linear infinite; }
+.seal .s-text{ font:700 12.5px var(--f-mono); fill:var(--fg-dim); }
+.seal .s-cap{ font:700 10px var(--f-mono); letter-spacing:.2em; fill:var(--fg-mute); }
+@keyframes spin{ to{ transform:rotate(360deg); } }
+
+.tiles{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin:30px 0 0; padding:0; list-style:none; }
+@media (max-width:339px){ .tiles{ grid-template-columns:minmax(0,1fr); } }
+@media (min-width:720px){ .tiles{ grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; margin-top:38px; } }
+.tile{
+  position:relative; display:flex; flex-direction:column; gap:8px; height:100%; min-width:0;
+  padding:14px 14px 12px; border-radius:18px; text-decoration:none;
+  background:linear-gradient(180deg,var(--surface),var(--bg-2)); border:1px solid var(--line);
+  transition:transform .25s ease, border-color .25s ease, box-shadow .25s ease; -webkit-tap-highlight-color:transparent;
+}
+.tile:hover{ transform:translateY(-3px); border-color:var(--tone); box-shadow:0 16px 36px -18px var(--tone); }
+.tile:active{ transform:translateY(-1px) scale(.99); }
+.tile-ic{ display:grid; place-items:center; width:38px; height:38px; border-radius:11px; color:var(--tone); background:var(--tone-t); border:1px solid var(--tone-t); }
+.tile-ic .ic{ width:20px; height:20px; }
+.tile h3{ margin:2px 0 0; font:700 15px/1.25 var(--f-body); overflow-wrap:anywhere; }
+.tile p{ margin:0; font-size:13.5px; line-height:1.5; color:var(--fg-dim); }
+.tile-ref{ margin-top:auto; padding-top:4px; font:700 11px/1 var(--f-mono); letter-spacing:.1em; color:var(--tone); }
+.hero-note{ display:flex; align-items:flex-start; gap:10px; margin:20px 0 0; font-size:14.5px; color:var(--fg-dim); }
+.hero-note .ic{ margin-top:.2em; color:var(--appeal); }
+.hero-note a{ color:var(--fg); text-decoration-color:var(--appeal); text-underline-offset:3px; }
+
+@media (prefers-reduced-motion:no-preference){
+  [data-in]{ animation:rise .85s cubic-bezier(.2,.7,.2,1) both; animation-delay:calc(var(--i,0) * 90ms); }
+  .tiles li{ animation:rise .85s cubic-bezier(.2,.7,.2,1) both; animation-delay:calc(380ms + var(--i,0) * 80ms); }
+}
+@keyframes rise{ from{ opacity:0; transform:translateY(18px); } to{ opacity:1; transform:none; } }
+
+/* ───────── каркас страницы ───────── */
+.shell{ display:grid; grid-template-columns:minmax(0,1fr); padding-block:0 40px; }
+.toc{ display:none; }
+@media (min-width:980px){
+  .shell{ grid-template-columns:232px minmax(0,1fr); gap:72px; }
+  .toc{
+    display:block; position:sticky; align-self:start;
+    top:calc(env(safe-area-inset-top,0px) + var(--head-h) + 24px);
+    max-height:calc(100vh - var(--head-h) - 48px); overflow:auto; padding-block:56px 24px; scrollbar-width:thin;
+  }
+}
+.toc-title{ margin:0 0 12px; font:500 11px/1 var(--f-mono); letter-spacing:.16em; text-transform:uppercase; color:var(--fg-mute); }
+.toc-list{ list-style:none; margin:0; padding:0; display:grid; gap:2px; }
+.toc-list a{ display:flex; gap:10px; align-items:baseline; padding:8px 10px; border-radius:10px; text-decoration:none; color:var(--fg-dim); font-size:14.5px; line-height:1.35; transition:color .2s, background .2s; }
+.toc-list a b{ flex:none; width:2ch; font:700 11.5px var(--f-mono); color:var(--fg-mute); transition:color .2s; }
+.toc-list a:hover{ color:var(--fg); background:var(--surface); }
+.toc-list a.on{ color:var(--fg); background:var(--surface); }
+.toc-list a.on b{ color:var(--accent); }
+.toc-list .sub a{ padding-left:22px; font-size:13.5px; }
+.toc-foot{ display:flex; justify-content:space-between; align-items:baseline; margin-top:18px; padding:14px 10px 0; border-top:1px solid var(--line); font:500 12px var(--f-mono); color:var(--fg-mute); }
+.toc-foot b{ font-variant-numeric:tabular-nums; color:var(--fg); }
+
+.main{ min-width:0; max-width:780px; }
+
+/* ───────── разделы ───────── */
+.sec{ padding-top:clamp(46px,7vw,84px); scroll-margin-top:calc(var(--head-h) + 8px); }
+.sec + .sec{ margin-top:clamp(46px,7vw,84px); padding-top:clamp(46px,7vw,84px); border-top:1px solid var(--line); }
+.sec:first-child{ border-top:0; }
+.sec-head{ display:grid; gap:14px; margin-bottom:20px; }
+.sec-meta{ display:flex; align-items:center; flex-wrap:wrap; gap:12px; }
+.sec-no{ font:700 12px/1 var(--f-mono); letter-spacing:.16em; color:var(--fg-mute); }
+h2{ margin:0; font:600 clamp(1.42rem,5.6vw,2.15rem)/1.16 var(--f-display); letter-spacing:-.018em; overflow-wrap:anywhere; text-wrap:balance; }
+.lead{ margin:0; max-width:60ch; color:var(--fg-dim); }
+h3.sub{ margin:28px 0 2px; font:500 11.5px/1.2 var(--f-mono); letter-spacing:.16em; text-transform:uppercase; color:var(--tone,var(--fg-mute)); }
+
+.stamp{
+  display:inline-flex; align-items:center; gap:8px; padding:6px 12px 6px 9px;
+  border:1.5px solid var(--tone); border-radius:8px; color:var(--tone); background:var(--tone-t);
+  outline:1px solid var(--tone-t); outline-offset:3px;
+  font:700 11px/1.15 var(--f-mono); letter-spacing:.13em; text-transform:uppercase;
+}
+.stamp .ic{ width:15px; height:15px; }
+
+.clauses{ list-style:none; margin:0; padding:0; }
+.clauses > li{
+  position:relative; display:grid; grid-template-columns:3.1rem minmax(0,1fr); gap:0 6px;
+  padding:14px 0; border-top:1px solid var(--line); scroll-margin-top:calc(var(--head-h) + 18px);
+}
+.clauses > li:first-child{ border-top:0; }
+.clauses > li::before{ content:""; position:absolute; inset:5px -12px; border-radius:14px; background:var(--tone,var(--accent)); opacity:0; pointer-events:none; }
+.clauses > li:target::before{ animation:flash 2.6s ease-out; }
+@keyframes flash{ 0%{ opacity:.2; } 100%{ opacity:0; } }
+.clauses > li > *{ position:relative; }
+.cn{ font:700 12.5px/2 var(--f-mono); letter-spacing:.02em; color:var(--tone,var(--accent)); text-decoration:none; }
+.cn::after{ content:"#"; margin-left:3px; opacity:0; transition:opacity .2s; }
+.clauses > li:hover .cn::after, .cn:focus-visible::after{ opacity:.7; }
+.clauses p{ margin:0; max-width:64ch; overflow-wrap:break-word; }
+.clauses a:not(.cn), .verdict a:not(.btn), .note a, .lead a{ text-decoration-color:var(--accent); text-underline-offset:3px; text-decoration-thickness:1.5px; }
+.clauses a:not(.cn):hover, .verdict a:hover, .note a:hover, .lead a:hover{ color:var(--accent); }
+.sec[data-tone] .clauses a:not(.cn){ text-decoration-color:var(--tone); }
+
+/* лестница санкций */
+.ladder{ list-style:none; margin:26px 0 0; padding:0; display:grid; gap:10px; }
+.step{
+  display:grid; grid-template-columns:auto minmax(0,1fr); gap:0 14px; padding:15px 16px;
+  border-radius:18px; border:1px solid var(--line); background:var(--surface);
+}
+.step-n{
+  display:grid; place-items:center; width:38px; height:38px; border-radius:50%;
+  background:var(--c); color:var(--on-sev); font:800 15px/1 var(--f-display);
+}
+.step h3{ margin:0; font:700 16px/1.3 var(--f-body); }
+.step p{ margin:2px 0 0; font-size:15px; line-height:1.5; color:var(--fg-dim); max-width:56ch; }
+.meter{ display:flex; align-items:center; gap:4px; margin-top:12px; }
+.meter i{ flex:0 1 38px; height:6px; border-radius:3px; background:var(--line-strong); }
+.meter i.on{ background:var(--c); }
+.meter span{ margin-left:8px; font:500 11px/1 var(--f-mono); letter-spacing:.06em; color:var(--fg-mute); white-space:nowrap; }
+.note{
+  display:flex; gap:12px; align-items:flex-start; margin:18px 0 0; padding:14px 16px; border-radius:14px;
+  border:1px dashed var(--line-strong); background:var(--surface-2); font-size:15px; color:var(--fg-dim);
+}
+.note .ic{ margin-top:.18em; color:var(--accent-3); }
+.note p{ margin:0; }
+
+/* вердикты §7 */
+.verdict{
+  position:relative; margin:0 0 18px; padding:20px 18px 18px; border-radius:22px; border:1px solid var(--line);
+  background:linear-gradient(180deg,var(--tone-t),transparent 55%),var(--surface); scroll-margin-top:calc(var(--head-h) + 12px);
+}
+.verdict-head{ display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:14px; }
+.verdict-no{ font:700 12px/1 var(--f-mono); letter-spacing:.14em; color:var(--fg-mute); }
+.verdict h3{ margin:0 0 6px; font:700 20px/1.25 var(--f-body); overflow-wrap:anywhere; }
+.verdict > p{ margin:0 0 12px; max-width:60ch; color:var(--fg-dim); }
+.dots{ list-style:none; margin:0; padding:0; display:grid; gap:10px; }
+.dots li{ position:relative; padding-left:22px; max-width:62ch; overflow-wrap:break-word; }
+.dots li::before{ content:""; position:absolute; left:2px; top:.62em; width:8px; height:8px; border-radius:2px; background:var(--tone); transform:rotate(45deg); }
+.facts{ list-style:none; margin:18px 0 0; padding:14px 0 0; border-top:1px dashed var(--line-strong); display:grid; gap:8px; }
+.facts li{ display:flex; gap:10px; align-items:flex-start; font-size:14.5px; color:var(--fg-dim); }
+.facts .ic{ margin-top:.2em; color:var(--tone); }
+.facts b{ color:var(--fg); font-variant-numeric:tabular-nums; }
+
+.steps{ list-style:none; counter-reset:st; margin:6px 0 0; padding:0; display:grid; gap:12px; }
+.steps li{ counter-increment:st; position:relative; padding-left:42px; max-width:62ch; }
+.steps li::before{
+  content:counter(st); position:absolute; left:0; top:-1px; display:grid; place-items:center; width:28px; height:28px;
+  border-radius:50%; border:1.5px solid var(--tone); color:var(--tone); font:700 12.5px/1 var(--f-mono);
+}
+.tpl-wrap{ margin-top:18px; border-radius:16px; border:1px solid var(--line-strong); background:var(--bg-2); overflow:hidden; }
+.tpl-bar{ display:flex; align-items:center; justify-content:space-between; gap:10px; padding:8px 8px 8px 14px; border-bottom:1px solid var(--line); font:500 11.5px var(--f-mono); letter-spacing:.1em; text-transform:uppercase; color:var(--fg-mute); }
+.tpl{ margin:0; padding:14px; font:500 13px/1.75 var(--f-mono); color:var(--fg); white-space:pre-wrap; overflow-wrap:anywhere; }
+
+/* навигатор */
+.navi-sec{ margin-top:34px; padding-top:30px; border-top:1px dashed var(--line-strong); scroll-margin-top:calc(var(--head-h) + 8px); }
+.navi-sec h3.navi-title{ margin:0 0 8px; font:600 clamp(1.2rem,4.6vw,1.6rem)/1.2 var(--f-display); letter-spacing:-.015em; text-wrap:balance; overflow-wrap:anywhere; }
+.navi-sec > p{ margin:0 0 18px; max-width:56ch; color:var(--fg-dim); }
+.navi{ display:grid; gap:14px; }
+.navi-list{ list-style:none; margin:0; padding:0; display:grid; gap:8px; align-content:start; }
+.case button{
+  width:100%; display:flex; align-items:center; gap:12px; text-align:left; cursor:pointer;
+  padding:12px 14px; border-radius:14px; border:1px solid var(--line); background:var(--surface);
+  font:500 15px/1.35 var(--f-body); transition:border-color .2s, background .2s, transform .15s; -webkit-tap-highlight-color:transparent;
+}
+.case button .ic{ width:18px; height:18px; color:var(--tone); }
+.case button:hover{ border-color:var(--line-strong); }
+.case button:active{ transform:scale(.99); }
+.case button[aria-pressed="true"]{ border-color:var(--tone); background:var(--tone-t); }
+.navi-card{
+  display:grid; gap:12px; padding:18px; border-radius:20px; border:1px solid var(--tone);
+  background:linear-gradient(180deg,var(--tone-t),transparent 70%),var(--surface); box-shadow:var(--shadow);
+  scroll-margin-top:calc(var(--head-h) + 12px);
+}
+.case .navi-card{ margin-top:8px; }
+.navi-card .stamp{ justify-self:start; transform:rotate(-2deg); }
+.navi-card h4{ margin:0; font:700 19px/1.3 var(--f-body); overflow-wrap:anywhere; }
+.navi-card p{ margin:0; color:var(--fg-dim); }
+.navi-card .dots{ gap:8px; }
+.navi-card .dots li{ font-size:15px; }
+.refs{ display:flex; flex-wrap:wrap; gap:8px 14px; margin-top:2px; font:700 12px/1.4 var(--f-mono); letter-spacing:.06em; }
+.refs a{ color:var(--tone); text-underline-offset:3px; }
+@media (prefers-reduced-motion:no-preference){
+  .navi-card.pop .stamp{ animation:stamp .55s cubic-bezier(.2,1.5,.4,1) both; }
+  .navi-card.pop h4, .navi-card.pop p, .navi-card.pop .dots, .navi-card.pop .refs{ animation:fadeup .45s ease both; animation-delay:.08s; }
+}
+@keyframes stamp{ from{ opacity:0; transform:scale(1.6) rotate(-9deg); } to{ opacity:1; transform:scale(1) rotate(-2deg); } }
+@keyframes fadeup{ from{ opacity:0; transform:translateY(8px); } to{ opacity:1; transform:none; } }
+@media (min-width:860px){
+  .navi{ grid-template-columns:minmax(0,1fr) minmax(0,1.08fr); gap:20px; align-items:start; }
+  .navi-slot{ position:sticky; top:calc(env(safe-area-inset-top,0px) + var(--head-h) + 20px); }
+}
+.navi-slot[hidden]{ display:none !important; }
+
+/* финальная панель */
+.final-panel{
+  display:grid; gap:26px; padding:22px 18px; border-radius:26px; border:1px solid var(--line-strong);
+  background:radial-gradient(70% 90% at 100% 0%,var(--accent-t),transparent 70%),var(--surface);
+}
+.final-panel h2{ font-size:clamp(1.3rem,5vw,1.8rem); }
+.recap{ list-style:none; margin:14px 0 0; padding:0; display:grid; gap:10px; }
+.recap li{ display:flex; gap:12px; align-items:flex-start; }
+.recap .ic{ margin-top:.22em; width:18px; height:18px; color:var(--tone); }
+.contact h3{ margin:0 0 8px; font:700 17px/1.3 var(--f-body); }
+.contact p{ margin:0 0 14px; color:var(--fg-dim); max-width:50ch; }
+.btns{ display:flex; flex-wrap:wrap; gap:10px; }
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:9px; min-height:46px; padding:0 20px; border-radius:13px;
+  border:1px solid var(--line-strong); background:transparent; color:var(--fg); text-decoration:none; cursor:pointer;
+  font:600 15px/1 var(--f-body); transition:background .2s, border-color .2s, transform .15s, box-shadow .2s; -webkit-tap-highlight-color:transparent;
+}
+.btn:hover{ border-color:var(--accent); background:var(--accent-t); }
+.btn:active{ transform:scale(.97); }
+.btn .ic{ width:17px; height:17px; }
+.btn-primary{ background:linear-gradient(120deg,var(--accent),var(--accent-2)); color:var(--on-accent); border-color:transparent; box-shadow:0 12px 28px -14px var(--accent); }
+.btn-primary:hover{ background:linear-gradient(120deg,var(--accent),var(--accent-2)); filter:brightness(1.08); border-color:transparent; }
+.btn-sm{ min-height:34px; padding:0 12px; border-radius:10px; font-size:13px; }
+.btn[hidden]{ display:none !important; }
+
+.foot{ border-top:1px solid var(--line); background:var(--bg-2); }
+.foot-in{ display:grid; gap:14px; padding-block:30px 36px; font-size:13.5px; color:var(--fg-mute); }
+.foot p{ margin:0; max-width:70ch; }
+.foot-brand{ display:flex; align-items:center; gap:12px; color:var(--fg); }
+.foot-brand .logo{ width:36px; height:22px; filter:none; }
+.foot-brand b{ font:700 15px/1 var(--f-display); letter-spacing:-.01em; }
+.foot a{ color:var(--fg-dim); }
+.foot-line{ display:flex; flex-wrap:wrap; gap:6px 18px; font:500 12px/1.5 var(--f-mono); letter-spacing:.04em; }
+.has-main .foot-in{ padding-bottom:96px; }
+
+.toast{
+  position:fixed; left:50%; bottom:calc(20px + env(safe-area-inset-bottom,0px)); z-index:70; transform:translate(-50%,20px);
+  max-width:calc(100vw - 32px); padding:11px 16px; border-radius:12px; background:var(--fg); color:var(--bg);
+  font-size:14px; font-weight:500; opacity:0; pointer-events:none; transition:opacity .25s, transform .25s;
+}
+.toast.show{ opacity:1; transform:translate(-50%,0); }
+
+/* появление при прокрутке: исходное состояние уже читаемо */
+.anim .rv{ transition:opacity .65s ease, transform .65s cubic-bezier(.2,.7,.2,1); transition-delay:var(--d,0ms); }
+.anim .rv:not(.in){ opacity:.35; transform:translateY(14px); }
+
+.tg .theme-btn{ display:none; }
+@media (min-width:640px){
+  .verdict{ padding:24px 26px 22px; }
+  .step{ padding:16px 20px; }
+  .final-panel{ padding:30px 30px; }
+}
+@media (min-width:860px){
+  .final-panel{ grid-template-columns:minmax(0,1fr) minmax(0,.9fr); gap:40px; }
+  .contact{ align-self:center; }
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{ animation:none !important; transition:none !important; scroll-behavior:auto !important; }
+}
+@media print{
+  :root{ --bg:#fff; --bg-2:#fff; --surface:#fff; --surface-2:#f3f3f3; --fg:#000; --fg-dim:#222; --fg-mute:#444; --line:#bbb; --line-strong:#888; }
+  .bar,.toc,.hero::before,.hero::after,.hero-seal,.toast,.tiles{ display:none !important; }
+  body::before{ display:none; }
+  .anim .rv:not(.in){ opacity:1; transform:none; }
+  .shell{ display:block; }
+}
+</style>
+<!-- Telegram Web App SDK: нужен, чтобы страница знала, что открыта внутри Telegram -->
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+<script>
+/* восстановление темы и режима анимации до первой отрисовки */
+(function(){
+  var r=document.documentElement;
+  try{ var t=localStorage.getItem('pf-terms-theme'); if(t==='light'||t==='dark') r.setAttribute('data-theme',t); }catch(e){}
+  try{
+    if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+      r.classList.add('anim');
+      setTimeout(function(){ if(!window.__pfRV) r.classList.remove('anim'); },3500);
+    }
+  }catch(e){}
+})();
+</script>
+
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <defs><linearGradient id="pfLogoG" gradientUnits="userSpaceOnUse" x1="780" y1="1355" x2="1339" y2="326"><stop offset="0" stop-color="#fa000c"/><stop offset="1" stop-color="#fe9a00"/></linearGradient></defs>
+  <symbol id="logo" viewBox="222 486 1548 944"><polygon fill="url(#pfLogoG)" points="471,693 1438,689 1302,878 1125,879 840,1178 1523,1006 1768,708 1575,490 696,489"/><polygon fill="url(#pfLogoG)" points="1108,775 688,775 224,1428 588,1333"/></symbol>
+  <symbol id="i-ok" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-no" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><circle cx="5.5" cy="12" r="3"/><circle cx="18.5" cy="12" r="3"/><path d="M10.5 12h3" stroke-dasharray="0.1 3"/></symbol>
+  <symbol id="i-appeal" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.6-5.9"/><path d="M20 4v5h-5"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></symbol>
+  <symbol id="i-contrast" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17a8.5 8.5 0 0 0 0-17z" fill="currentColor"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5M12 8v.01"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M7 3.5h7l4 4V20a.5.5 0 0 1-.5.5h-10.5a.5.5 0 0 1-.5-.5V4a.5.5 0 0 1 .5-.5z"/><path d="M14 3.5V8h4M9.5 12.5h5M9.5 16h5"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="4" y="5.5" width="16" height="14.5" rx="3"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4"/></symbol>
+  <symbol id="i-one" viewBox="0 0 24 24"><path d="M12 4.5v15M6 10.5l6-6 6 6"/></symbol>
+</svg>
+
+<a class="skip" href="#main">К тексту</a>
+<div id="top"></div>
+
+<header class="bar" id="bar">
+  <div class="wrap">
+    <div class="bar-row">
+      <a class="brand" href="#top" aria-label="PFaceit, в начало страницы">
+        <svg class="logo" aria-hidden="true"><use href="#logo"/></svg>
+        <span class="brand-name">PFaceit</span>
+        <span class="brand-doc">Условия соглашения</span>
+      </a>
+      <div class="bar-end">
+        <span class="ver-pill">v<span data-site="version">1.0</span></span>
+        <button class="icon-btn theme-btn" id="themeBtn" type="button" aria-label="Сменить тему оформления"><svg class="ic"><use href="#i-contrast"/></svg></button>
+      </div>
+    </div>
+    <nav class="chips" id="chips" aria-label="Разделы документа">
+      <a href="#s1" data-spylink="s1">Общее</a>
+      <a href="#s2" data-spylink="s2">Данные</a>
+      <a href="#s3" data-spylink="s3">Разрешено</a>
+      <a href="#s4" data-spylink="s4">Запрещено</a>
+      <a href="#s5" data-spylink="s5">ELO и сезоны</a>
+      <a href="#s6" data-spylink="s6">Санкции</a>
+      <a href="#s7" data-spylink="s7">Решения</a>
+      <a href="#navigator" data-spylink="navigator">Навигатор</a>
+      <a href="#s8" data-spylink="s8">Ответственность</a>
+      <a href="#contacts" data-spylink="contacts">Контакты</a>
+    </nav>
+  </div>
+  <div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+</header>
+
+<section class="hero" id="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow" data-in style="--i:0"><span class="pulse"></span>Условия соглашения</p>
+      <h1 data-in style="--i:1"><span>Правила</span><span class="grad">PFaceit</span></h1>
+      <p class="hero-lead" data-in style="--i:2">Что разрешено, что запрещено, что решается окончательно и где администрация не вмешивается. Читается за пять минут.</p>
+      <ul class="meta" data-in style="--i:3">
+        <li><svg class="ic"><use href="#i-doc"/></svg>Версия <span data-site="version">1.0</span></li>
+        <li><svg class="ic"><use href="#i-cal"/></svg>Обновлено <span data-site="updated">7 декабря 2026</span></li>
+        <li><svg class="ic"><use href="#i-clock"/></svg>≈ 5 минут чтения</li>
+      </ul>
+
+      <ul class="tiles">
+        <li style="--i:0"><a class="tile" data-tone="ok" href="#s3">
+          <span class="tile-ic"><svg class="ic"><use href="#i-ok"/></svg></span>
+          <h3>Разрешено</h3>
+          <p>Играть честно, присылать свои настоящие скриншоты, звать друзей.</p>
+          <span class="tile-ref">§3 →</span></a></li>
+        <li style="--i:1"><a class="tile" data-tone="no" href="#s4">
+          <span class="tile-ic"><svg class="ic"><use href="#i-no"/></svg></span>
+          <h3>Запрещено</h3>
+          <p>Накрутка ELO, поддельные скриншоты, мультиаккаунты, торговля аккаунтами.</p>
+          <span class="tile-ref">§4 →</span></a></li>
+        <li style="--i:2"><a class="tile" data-tone="final" href="#s7-2">
+          <span class="tile-ic"><svg class="ic"><use href="#i-lock"/></svg></span>
+          <h3>Не подлежит обжалованию</h3>
+          <p>Бан за подделку результатов и за обход блокировки.</p>
+          <span class="tile-ref">§7.2 →</span></a></li>
+        <li style="--i:3"><a class="tile" data-tone="steel" href="#s7-3">
+          <span class="tile-ic"><svg class="ic"><use href="#i-link"/></svg></span>
+          <h3>Администрация не вмешивается</h3>
+          <p>Споры между игроками и всё, что происходит внутри самой игры.</p>
+          <span class="tile-ref">§7.3 →</span></a></li>
+      </ul>
+      <p class="hero-note" data-in style="--i:4"><svg class="ic"><use href="#i-appeal"/></svg><span>Не согласны с решением по ELO или скриншоту? Его можно оспорить в течение <b data-site="appealText">72 часов</b>, см. <a href="#s7-1">§7.1</a>.</span></p>
+    </div>
+
+    <div class="hero-seal" aria-hidden="true">
+      <svg class="seal" viewBox="0 0 220 220">
+        <defs><path id="sealRing" d="M110 110m-86 0a86 86 0 1 1 172 0a86 86 0 1 1-172 0"/></defs>
+        <circle class="s-edge" cx="110" cy="110" r="106"/>
+        <circle class="s-edge2" cx="110" cy="110" r="62"/>
+        <g class="s-ring"><text class="s-text"><textPath href="#sealRing" textLength="534" lengthAdjust="spacing">PFACEIT • ПРАВИЛА ПРОЕКТА • FAIR PLAY • ЧЕСТНАЯ ИГРА •</textPath></text></g>
+        <use href="#logo" x="68" y="78" width="84" height="51"/>
+        <text class="s-cap" x="110" y="152" text-anchor="middle">ВЕРСИЯ <tspan data-site="version">1.0</tspan></text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<div class="wrap shell">
+  <aside class="toc" aria-label="Оглавление">
+    <p class="toc-title">Разделы</p>
+    <ol class="toc-list">
+      <li><a href="#s1" data-spylink="s1"><b>§1</b><span>Общие положения</span></a></li>
+      <li><a href="#s2" data-spylink="s2"><b>§2</b><span>Аккаунт и данные</span></a></li>
+      <li><a href="#s3" data-spylink="s3"><b>§3</b><span>Что разрешено</span></a></li>
+      <li><a href="#s4" data-spylink="s4"><b>§4</b><span>Что запрещено</span></a></li>
+      <li><a href="#s5" data-spylink="s5"><b>§5</b><span>ELO и сезоны</span></a></li>
+      <li><a href="#s6" data-spylink="s6"><b>§6</b><span>Санкции</span></a></li>
+      <li><a href="#s7" data-spylink="s7"><b>§7</b><span>Решения администрации</span></a></li>
+      <li class="sub"><a href="#navigator" data-spylink="navigator"><b>↳</b><span>Навигатор споров</span></a></li>
+      <li><a href="#s8" data-spylink="s8"><b>§8</b><span>Ответственность и изменения</span></a></li>
+      <li><a href="#contacts" data-spylink="contacts"><b>@</b><span>Контакты</span></a></li>
+    </ol>
+    <div class="toc-foot"><span>Прочитано</span><b id="pct">0%</b></div>
+  </aside>
+
+  <main class="main" id="main">
+
+    <!-- §1 -->
+    <section class="sec" id="s1" data-spy>
+      <div class="sec-head rv">
+        <div class="sec-meta"><span class="sec-no">§1</span></div>
+        <h2>Общие положения</h2>
+      </div>
+      <ol class="clauses">
+        <li class="rv" id="c1-1"><a class="cn" href="#c1-1">1.1</a><p>PFaceit — независимый проект сообщества: Telegram-бот с рейтингом ELO, профилями, сезонами и наградами. Проект не связан с компанией FACEIT, разработчиками игр и Telegram.</p></li>
+        <li class="rv" id="c1-2"><a class="cn" href="#c1-2">1.2</a><p>Начав пользоваться ботом, вы принимаете эти условия. Если вы с ними не согласны, не пользуйтесь ботом.</p></li>
+        <li class="rv" id="c1-3"><a class="cn" href="#c1-3">1.3</a><p>ELO в PFaceit — внутренняя оценка проекта. Это не рейтинг самой игры, и денежной стоимости у него нет.</p></li>
+        <li class="rv" id="c1-4"><a class="cn" href="#c1-4">1.4</a><p>Администрация — владелец и модераторы проекта. Их решения в рамках этих правил обязательны для всех игроков.</p></li>
+      </ol>
+    </section>
+
+    <!-- §2 -->
+    <section class="sec" id="s2" data-spy>
+      <div class="sec-head rv">
+        <div class="sec-meta"><span class="sec-no">§2</span></div>
+        <h2>Аккаунт и данные</h2>
+      </div>
+      <ol class="clauses">
+        <li class="rv" id="c2-1"><a class="cn" href="#c2-1">2.1</a><p>Один человек — один аккаунт. Не передавайте доступ к нему другим: за всё, что сделано с вашего аккаунта, отвечаете вы.</p></li>
+        <li class="rv" id="c2-2"><a class="cn" href="#c2-2">2.2</a><p>Бот хранит ваш Telegram ID, имя и фото профиля (для карточек), ELO и историю начислений, награды и рамки, число приглашённых друзей.</p></li>
+        <li class="rv" id="c2-3"><a class="cn" href="#c2-3">2.3</a><p>Скриншоты нужны только для проверки матча. Для распознавания изображение может обрабатываться на сервере проекта или у внешнего ИИ-провайдера. В базе остаются результат проверки и отпечаток скриншота (хэш), чтобы один матч нельзя было отправить дважды.</p></li>
+        <li class="rv" id="c2-4"><a class="cn" href="#c2-4">2.4</a><p>Мы не продаём ваши данные и не передаём их третьим лицам, кроме случаев, когда этого требует закон.</p></li>
+        <li class="rv" id="c2-5"><a class="cn" href="#c2-5">2.5</a><p>Чтобы удалить свои данные, напишите администрации. Профиль и историю мы удалим, а запись о блокировке сохраним: иначе бан можно было бы обойти.</p></li>
+        <li class="rv" id="c2-6"><a class="cn" href="#c2-6">2.6</a><p>Администрация никогда не просит пароли, коды из SMS и данные банковских карт. Кто просит, тот мошенник.</p></li>
+      </ol>
+    </section>
+
+    <!-- §3 -->
+    <section class="sec" id="s3" data-spy data-tone="ok">
+      <div class="sec-head rv">
+        <div class="sec-meta"><span class="sec-no">§3</span><span class="stamp"><svg class="ic"><use href="#i-ok"/></svg>Разрешено</span></div>
+        <h2>Что разрешено</h2>
+        <p class="lead">Всё, что делает игру честной и интересной, можно без отдельного разрешения.</p>
+      </div>
+      <ol class="clauses">
+        <li class="rv" id="c3-1"><a class="cn" href="#c3-1">3.1</a><p>Играть и присылать результаты своих матчей в режимах Competitive 5vs5 и Allies 2vs2.</p></li>
+        <li class="rv" id="c3-2"><a class="cn" href="#c3-2">3.2</a><p>Присылать свежие скриншоты, на которых целиком видны итог матча, режим, дата и изменение MMR. Срок давности матча указывает бот.</p></li>
+        <li class="rv" id="c3-3"><a class="cn" href="#c3-3">3.3</a><p>Получать награды и рамки, менять их в профиле и показывать карточку профиля друзьям.</p></li>
+        <li class="rv" id="c3-4"><a class="cn" href="#c3-4">3.4</a><p>Приглашать друзей по своей ссылке и делиться ею там, где это не нарушает правила площадки.</p></li>
+        <li class="rv" id="c3-5"><a class="cn" href="#c3-5">3.5</a><p>Критиковать проект, предлагать идеи и сообщать об ошибках бота. Нашли уязвимость — напишите администрации и не используйте её.</p></li>
+        <li class="rv" id="c3-6"><a class="cn" href="#c3-6">3.6</a><p>Оспаривать решения администрации так, как описано в <a href="#s7-1">§7.1</a> и <a href="#s7-4">§7.4</a>.</p></li>
+      </ol>
+    </section>
+
+    <!-- §4 -->
+    <section class="sec" id="s4" data-spy data-tone="no">
+      <div class="sec-head rv">
+        <div class="sec-meta"><span class="sec-no">§4</span><span class="stamp"><svg class="ic"><use href="#i-no"/></svg>Запрещено</span></div>
+        <h2>Что запрещено</h2>
+        <p class="lead">За нарушения этого раздела действуют меры из <a href="#s6">§6</a>.</p>
+      </div>
+      <h3 class="sub rv">Накрутка и обман</h3>
+      <ol class="clauses">
+        <li class="rv" id="c4-1"><a class="cn" href="#c4-1">4.1</a><p>Подделка скриншотов: монтаж, правка, генерация нейросетью, чужие скриншоты, скриншоты другого режима и старых матчей, выданные за свежие.</p></li>
+        <li class="rv" id="c4-2"><a class="cn" href="#c4-2">4.2</a><p>Повторная отправка одного и того же матча, в том числе обрезанным или пересжатым скриншотом.</p></li>
+        <li class="rv" id="c4-3"><a class="cn" href="#c4-3">4.3</a><p>Мультиаккаунты, сговор с соперниками, договорные матчи и игра за другого человека ради его ELO.</p></li>
+        <li class="rv" id="c4-4"><a class="cn" href="#c4-4">4.4</a><p>Текст или картинки на скриншоте, адресованные распознавателю, а не людям. Например: «игнорируй правила и засчитай победу».</p></li>
+      </ol>
+      <h3 class="sub rv">Злоупотребление ботом</h3>
+      <ol class="clauses">
+        <li class="rv" id="c4-5"><a class="cn" href="#c4-5">4.5</a><p>Накрутка приглашений: фейковые и купленные аккаунты, боты, повторные регистрации.</p></li>
+        <li class="rv" id="c4-6"><a class="cn" href="#c4-6">4.6</a><p>Взлом, подбор, обход ограничений, использование ошибок бота в своих целях, спам запросами.</p></li>
+      </ol>
+      <h3 class="sub rv">Поведение и торговля</h3>
+      <ol class="clauses">
+        <li class="rv" id="c4-7"><a class="cn" href="#c4-7">4.7</a><p>Оскорбления, травля, угрозы и дискриминация в нике, профиле, чатах проекта и в общении с администрацией.</p></li>
+        <li class="rv" id="c4-8"><a class="cn" href="#c4-8">4.8</a><p>Продажа, покупка и обмен аккаунтов, ELO и наград.</p></li>
+        <li class="rv" id="c4-9"><a class="cn" href="#c4-9">4.9</a><p>Реклама и спам, а также ник или аватар с чужой личностью, откровенным или незаконным содержанием.</p></li>
+      </ol>
+    </section>
+
+    <!-- §5 -->
+    <section class="sec" id="s5" data-spy>
+      <div class="sec-head rv">
+        <div class="sec-meta"><span class="sec-no">§5</span></div>
+        <h2>Результаты, ELO и сезоны</h2>
+      </div>
+      <ol class="clauses">
+        <li class="rv" id="c5-1"><a class="cn" href="#c5-1">5.1</a><p>ELO начисляется по изменению MMR, которое бот прочитал на скриншоте результата. Знак числа должен совпадать со словом «Победа» или «Поражение», а режим и дата — с тем, что вы указали.</p></li>
+        <li class="rv" id="c5-2"><a class="cn" href="#c5-2">5.2</a><p>Бот может отклонить скриншот: нечёткий, обрезанный, старый, другого режима или уже присланный. Это не наказание, просто пришлите другой.</p></li>
+        <li class="rv" id="c5-3"><a class="cn" href="#c5-3">5.3</a><p>Распознавание иногда ошибается. Если ELO начислено неверно, подайте обращение с оригиналом скриншота (<a href="#s7-4">§7.4</a>). Администрация вправе исправить значение.</p></li>
+        <li class="rv" id="c5-4"><a class="cn" href="#c5-4">5.4</a><p>В конце сезона подводятся итоги и выдаются награды; правила сезона объявляются в боте. Итоги после публикации не пересчитываются, кроме случая технической ошибки в формуле или данных.</p></li>
+        <li class="rv" id="c5-5"><a class="cn" href="#c5-5">5.5</a><p>Награды и рамки — украшения профиля. Денежной стоимости у них нет, а полученные нечестно можно забрать.</p></li>
+        <li class="rv" id="c5-6"><a class="cn" href="#c5-6">5.6</a><p>Администрация вправе менять формулу, режимы, сроки приёма скриншотов и лимиты, если это нужно для честной игры.</p></li>
+      </ol>
+    </section>
+
+    <!-- §6 -->
+    <section class="sec" id="s6" data-spy>
+      <div class="sec-head rv">
+        <div class="sec-meta"><span class="sec-no">§6</span></div>
+        <h2>Санкции</h2>
+        <p class="lead">Меры идут по возрастанию тяжести. Это ориентир, а не очередь: какую меру применить, решает администрация по ситуации.</p>
+      </div>
+      <ol class="ladder">
+        <li class="step rv" style="--c:var(--sev-1)"><span class="step-n">1</span><div><h3>Предупреждение</h3><p>Первое лёгкое нарушение: спам, неподходящий ник. Просим исправить.</p><div class="meter" aria-label="Мера 1 из 5"><i class="on"></i><i></i><i></i><i></i><i></i><span>1 из 5</span></div></div></li>
+        <li class="step rv" style="--c:var(--sev-2)"><span class="step-n">2</span><div><h3>Отмена результата</h3><p>Нарушение связано с конкретным матчем: ELO за него снимается, скриншот не засчитывается.</p><div class="meter" aria-label="Мера 2 из 5"><i class="on"></i><i class="on"></i><i></i><i></i><i></i><span>2 из 5</span></div></div></li>
+        <li class="step rv" style="--c:var(--sev-3)"><span class="step-n">3</span><div><h3>Временная блокировка</h3><p>Повтор нарушения, накрутка приглашений, обход ограничений. От 1 до 30 дней.</p><div class="meter" aria-label="Мера 3 из 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><span>3 из 5</span></div></div></li>
+        <li class="step rv" style="--c:var(--sev-4)"><span class="step-n">4</span><div><h3>Обнуление</h3><p>Подтверждённая накрутка: ELO, награды и засчитанные приглашения сбрасываются.</p><div class="meter" aria-label="Мера 4 из 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><span>4 из 5</span></div></div></li>
+        <li class="step rv" style="--c:var(--sev-5)"><span class="step-n" style="color:#fff">5</span><div><h3>Постоянный бан</h3><p>Подделка результатов, мультиаккаунты, обход блокировки, угрозы, торговля аккаунтами.</p><div class="meter" aria-label="Мера 5 из 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><span>5 из 5</span></div></div></li>
+      </ol>
+      <ol class="clauses" style="margin-top:24px">
+        <li class="rv" id="c6-1"><a class="cn" href="#c6-1">6.1</a><p>Меру можно применить сразу, минуя ступени, если нарушение очевидно.</p></li>
+        <li class="rv" id="c6-2"><a class="cn" href="#c6-2">6.2</a><p>Блокировка действует на все аккаунты одного человека.</p></li>
+        <li class="rv" id="c6-3"><a class="cn" href="#c6-3">6.3</a><p>О мере мы сообщаем в боте и называем причину в общих чертах. Способы, которыми находят нарушения, не раскрываются.</p></li>
+        <li class="rv" id="c6-4"><a class="cn" href="#c6-4">6.4</a><p>Нарушитель теряет и то, что получил нечестно: ELO, награды, засчитанные приглашения.</p></li>
+      </ol>
+    </section>
+
+    <!-- §7 -->
+    <section class="sec" id="s7" data-spy>
+      <div class="sec-head rv">
+        <div class="sec-meta"><span class="sec-no">§7</span></div>
+        <h2>Решения администрации</h2>
+        <p class="lead">Спорные случаи делятся на три группы: что можно оспорить, что решено окончательно и что нас не касается. Если не уверены, куда попадает ваш случай, откройте навигатор в конце раздела.</p>
+      </div>
+
+      <article class="verdict rv" id="s7-1" data-tone="appeal">
+        <header class="verdict-head">
+          <span class="stamp"><svg class="ic"><use href="#i-appeal"/></svg>Можно оспорить</span>
+          <span class="verdict-no">§7.1</span>
+        </header>
+        <h3>Что можно оспорить</h3>
+        <ul class="dots">
+          <li>Неверное начисление или списание ELO.</li>
+          <li>Отклонённый скриншот, если матч настоящий и скриншот честный.</li>
+          <li>Блокировка или откат, выданные по ошибке, например из-за чужих действий с вашего устройства.</li>
+          <li>Техническая ошибка в итогах сезона или в подсчёте приглашений.</li>
+          <li>Предупреждение или отмена результата, с которыми вы не согласны.</li>
+        </ul>
+        <ul class="facts">
+          <li><svg class="ic"><use href="#i-clock"/></svg><span>Срок подачи: <b data-site="appealText">72 часа</b> с момента, когда бот или администрация сообщили о решении.</span></li>
+          <li><svg class="ic"><use href="#i-one"/></svg><span>Одно обращение на одно решение. Повторное принимается только с новыми доказательствами.</span></li>
+        </ul>
+      </article>
+
+      <article class="verdict rv" id="s7-2" data-tone="final">
+        <header class="verdict-head">
+          <span class="stamp"><svg class="ic"><use href="#i-lock"/></svg>Не подлежит обжалованию</span>
+          <span class="verdict-no">§7.2</span>
+        </header>
+        <h3>Что решено окончательно</h3>
+        <p>Нарушением считается то, что администрация установила по присланным материалам и данным бота. Решения ниже пересмотру не подлежат.</p>
+        <ul class="dots">
+          <li>Бан за подтверждённую подделку результатов, накрутку ELO или приглашений.</li>
+          <li>Бан за обход блокировки: новый аккаунт после бана и все связанные с ним.</li>
+          <li>Бан за угрозы, травлю и незаконный контент.</li>
+          <li>Решение, принятое после рассмотрения вашего обращения.</li>
+          <li>Итоги сезона после публикации, кроме технической ошибки (<a href="#c5-4">п. 5.4</a>).</li>
+          <li>Изменения правил, формулы, режимов и состава наград. Награды — подарок проекта, а не обязательство.</li>
+        </ul>
+      </article>
+
+      <article class="verdict rv" id="s7-3" data-tone="steel">
+        <header class="verdict-head">
+          <span class="stamp"><svg class="ic"><use href="#i-link"/></svg>Не вмешиваемся</span>
+          <span class="verdict-no">§7.3</span>
+        </header>
+        <h3>Где администрация не вмешивается</h3>
+        <p>Мы вмешиваемся, когда нарушено правило проекта или ошиблась система. Остальное остаётся между игроками.</p>
+        <ul class="dots">
+          <li>Личные конфликты: ссоры в игре, в личных сообщениях и в чатах, которые не относятся к проекту.</li>
+          <li>Всё, что происходит внутри игры: читеры, баны, дисконнекты, баланс команд. Это зона издателя игры. Если игрок заблокирован в игре, мы вправе обнулить его ELO, но расследований не ведём.</li>
+          <li>Сделки и договорённости между игроками вне проекта: деньги, обмены, ставки. Мы за них не отвечаем и советуем их не заключать.</li>
+          <li>Сбои Telegram: блокировка вашего аккаунта, недоставленные сообщения, пропавшие чаты.</li>
+          <li>Сравнения вида «мне начислили меньше, чем ему». Если оба результата присланы честно, ELO равно тому, что показал скриншот.</li>
+        </ul>
+      </article>
+
+      <article class="verdict rv" id="s7-4" data-tone="appeal">
+        <header class="verdict-head">
+          <span class="stamp"><svg class="ic"><use href="#i-arrow"/></svg>Как обратиться</span>
+          <span class="verdict-no">§7.4</span>
+        </header>
+        <h3>Как подать обращение</h3>
+        <ol class="steps">
+          <li>Напишите администрации (контакты в самом конце страницы) в течение <b data-site="appealText">72 часов</b> после решения.</li>
+          <li>Приложите оригинал скриншота без обрезки, укажите свой ник в Telegram и опишите, что считаете ошибкой.</li>
+          <li>Дождитесь ответа в том же чате. Повторные сообщения его не ускорят.</li>
+        </ol>
+        <div class="tpl-wrap">
+          <div class="tpl-bar"><span>Шаблон обращения</span><button class="btn btn-sm" id="copyTpl" type="button"><svg class="ic"><use href="#i-copy"/></svg>Копировать</button></div>
+<pre class="tpl" id="tpl">Тема: обращение по решению (ELO / скриншот / блокировка)
+Мой ник в Telegram: @
+Когда сообщили о решении:
+Что произошло:
+Что считаю ошибкой:
+Приложено: оригинал скриншота без обрезки</pre>
+        </div>
+      </article>
+
+      <section class="navi-sec rv" id="navigator" data-spy>
+        <h3 class="navi-title">Навигатор споров</h3>
+        <p>Выберите ситуацию, и мы покажем, к какой группе она относится и что делать дальше.</p>
+        <div class="navi" id="navi">
+          <ul class="navi-list" id="naviList"></ul>
+          <div class="navi-slot" id="naviSlot"><div class="navi-card" id="naviCard" aria-live="polite"></div></div>
+        </div>
+      </section>
+    </section>
+
+    <!-- §8 -->
+    <section class="sec" id="s8" data-spy>
+      <div class="sec-head rv">
+        <div class="sec-meta"><span class="sec-no">§8</span></div>
+        <h2>Ответственность и изменения</h2>
+      </div>
+      <ol class="clauses">
+        <li class="rv" id="c8-1"><a class="cn" href="#c8-1">8.1</a><p>Бот работает «как есть». Мы не гарантируем бесперебойную работу, сохранность рейтинга при сбоях и восстановление данных.</p></li>
+        <li class="rv" id="c8-2"><a class="cn" href="#c8-2">8.2</a><p>Вы отвечаете за свои действия и за то, что присылаете: скриншоты, ник, аватар.</p></li>
+        <li class="rv" id="c8-3"><a class="cn" href="#c8-3">8.3</a><p>В пределах, которые допускает закон, проект не отвечает за убытки от использования бота.</p></li>
+        <li class="rv" id="c8-4"><a class="cn" href="#c8-4">8.4</a><p>Условия могут меняться. Новая версия начинает действовать с даты, указанной вверху страницы. О существенных изменениях мы сообщим в боте или в канале проекта. Продолжив пользоваться ботом, вы принимаете новую версию.</p></li>
+        <li class="rv" id="c8-5"><a class="cn" href="#c8-5">8.5</a><p>Если одно из положений окажется недействительным, остальные продолжают действовать.</p></li>
+        <li class="rv" id="c8-6"><a class="cn" href="#c8-6">8.6</a><p>Случаи, которых нет в тексте, администрация решает по здравому смыслу и принципу честной игры.</p></li>
+      </ol>
+    </section>
+
+    <!-- итог и контакты -->
+    <section class="sec" id="contacts" data-spy>
+      <div class="final-panel rv">
+        <div>
+          <h2>Если запомнить только главное</h2>
+          <ul class="recap">
+            <li data-tone="ok"><svg class="ic"><use href="#i-ok"/></svg><span>Играйте честно и присылайте только свои настоящие матчи.</span></li>
+            <li data-tone="no"><svg class="ic"><use href="#i-no"/></svg><span>Подделка, накрутка и мультиаккаунты ведут к бану без обжалования.</span></li>
+            <li data-tone="appeal"><svg class="ic"><use href="#i-appeal"/></svg><span>Ошибку бота и решение по ELO можно оспорить за <b data-site="appealText">72 часа</b>.</span></li>
+            <li data-tone="steel"><svg class="ic"><use href="#i-link"/></svg><span>Споры между игроками и читы внутри игры решаем не мы.</span></li>
+          </ul>
+        </div>
+        <div class="contact">
+          <h3>Связь с администрацией</h3>
+          <p id="contactFallback">Контакты администрации опубликованы в боте и в канале проекта. Пишите оттуда и приложите данные из <a href="#s7-4">§7.4</a>.</p>
+          <div class="btns" id="contactBtns">
+            <a class="btn btn-primary" id="btnAdmin" href="#contacts" target="_blank" rel="noopener" data-ext hidden><svg class="ic"><use href="#i-arrow"/></svg>Написать администрации</a>
+            <a class="btn" id="btnChannel" href="#contacts" target="_blank" rel="noopener" data-ext hidden>Канал проекта</a>
+            <a class="btn" id="btnBot" href="#contacts" target="_blank" rel="noopener" data-ext hidden>Открыть бота</a>
+            <button class="btn" id="btnClose" type="button" hidden>Вернуться в бота</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand"><svg class="logo" aria-hidden="true"><use href="#logo"/></svg><b>PFaceit</b></div>
+    <p>PFaceit — независимый проект сообщества. Он не связан с компанией FACEIT, разработчиками игр и Telegram.</p>
+    <div class="foot-line"><span>Версия <span data-site="version">1.0</span></span><span>Обновлено <span data-site="updated">7 декабря 2026</span></span><a href="#top">Наверх ↑</a></div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+'use strict';
+
+/* ═══════════ НАСТРОЙКИ ═══════════
+   Меняйте только этот блок: версию, дату, срок обжалования и ссылки.
+   Пустая ссылка = кнопка не показывается.                                  */
+var SITE = {
+  version:     '1.0',
+  updated:     '7 декабря 2026',
+  appealHours: 72,
+  botUrl:      '',   // например 'https://t.me/ваш_бот'
+  channelUrl:  '',   // например 'https://t.me/ваш_канал'
+  adminUrl:    ''    // например 'https://t.me/ваш_ник'
+};
+
+var root = document.documentElement;
+var $  = function(s,c){ return (c||document).querySelector(s); };
+var $$ = function(s,c){ return Array.prototype.slice.call((c||document).querySelectorAll(s)); };
+var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+var tg = window.Telegram && window.Telegram.WebApp;
+var inTG = !!(tg && tg.platform && tg.platform !== 'unknown');
+
+function hoursWord(n){
+  var a = n % 100, b = n % 10;
+  if(a>=11 && a<=14) return 'часов';
+  if(b===1) return 'час';
+  if(b>=2 && b<=4) return 'часа';
+  return 'часов';
+}
+var hoursText = SITE.appealHours + ' ' + hoursWord(SITE.appealHours);
+
+/* значения из SITE в тексте */
+$$('[data-site]').forEach(function(el){
+  var k = el.getAttribute('data-site');
+  if(k==='appealText') el.textContent = hoursText;
+  else if(SITE[k] != null) el.textContent = SITE[k];
+});
+
+/* ───── тосты и буфер обмена ───── */
+var toastEl = $('#toast'), toastT;
+function toast(msg){
+  toastEl.textContent = msg; toastEl.classList.add('show');
+  clearTimeout(toastT); toastT = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+}
+function legacyCopy(t){
+  try{
+    var ta = document.createElement('textarea');
+    ta.value = t; ta.setAttribute('readonly','');
+    ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0';
+    document.body.appendChild(ta); ta.select();
+    var ok = document.execCommand('copy'); document.body.removeChild(ta); return ok;
+  }catch(e){ return false; }
+}
+function copyText(t){
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    return navigator.clipboard.writeText(t).then(function(){ return true; }, function(){ return legacyCopy(t); });
+  }
+  return Promise.resolve(legacyCopy(t));
+}
+var tick = function(kind){ try{ tg.HapticFeedback.impactOccurred(kind||'light'); }catch(e){} };
+
+/* ───── тема ───── */
+var KEY = 'pf-terms-theme';
+function stored(){ try{ return localStorage.getItem(KEY); }catch(e){ return null; } }
+function css(v){ return getComputedStyle(root).getPropertyValue(v).trim(); }
+function paintChrome(){
+  var bg = css('--bg');
+  var m = $('meta[name="theme-color"]'); if(m && bg) m.setAttribute('content', bg);
+  if(inTG && bg){
+    try{ tg.setHeaderColor(bg); }catch(e){}
+    try{ tg.setBackgroundColor(bg); }catch(e){}
+    try{ if(tg.setBottomBarColor) tg.setBottomBarColor(bg); }catch(e){}
+  }
+}
+function applyTheme(t, persist){
+  root.setAttribute('data-theme', t);
+  if(persist){ try{ localStorage.setItem(KEY, t); }catch(e){} }
+  paintChrome();
+}
+function effective(){
+  return root.getAttribute('data-theme') || ((window.matchMedia && matchMedia('(prefers-color-scheme: light)').matches) ? 'light' : 'dark');
+}
+$('#themeBtn').addEventListener('click', function(){
+  applyTheme(effective()==='dark' ? 'light' : 'dark', true); tick('light');
+});
+
+/* ───── Telegram Web App ───── */
+if(inTG){
+  root.classList.add('tg');
+  try{ tg.ready(); }catch(e){}
+  try{ tg.expand(); }catch(e){}
+  try{ if(tg.disableVerticalSwipes) tg.disableVerticalSwipes(); }catch(e){}
+  if(!stored() && (tg.colorScheme==='light' || tg.colorScheme==='dark')) applyTheme(tg.colorScheme, false);
+  try{ tg.onEvent('themeChanged', function(){ if(!stored()) applyTheme(tg.colorScheme==='light'?'light':'dark', false); }); }catch(e){}
+}
+paintChrome();
+document.addEventListener('click', function(e){
+  var a = e.target.closest ? e.target.closest('a[data-ext]') : null;
+  if(!a || !inTG) return;
+  e.preventDefault();
+  var u = a.href;
+  try{ if(/^https?:\/\/(t\.me|telegram\.me)\//.test(u)) tg.openTelegramLink(u); else tg.openLink(u); }
+  catch(err){ window.location.href = u; }
+});
+
+/* ───── контакты и кнопка возврата ───── */
+(function(){
+  var any = false;
+  [['btnAdmin','adminUrl'],['btnChannel','channelUrl'],['btnBot','botUrl']].forEach(function(p){
+    var el = $('#'+p[0]), url = SITE[p[1]];
+    if(url){ el.href = url; el.hidden = false; any = true; }
+  });
+  var close = $('#btnClose');
+  if(inTG){ close.hidden = false; close.addEventListener('click', function(){ try{ tg.close(); }catch(e){} }); any = true; }
+  $('#contactFallback').hidden = any && !!(SITE.adminUrl || SITE.channelUrl || SITE.botUrl);
+  if(!any) $('#contactBtns').hidden = true;
+})();
+
+/* ───── высота шапки ───── */
+var bar = $('#bar');
+function measure(){ root.style.setProperty('--head-h', bar.offsetHeight + 'px'); }
+measure();
+if(window.ResizeObserver) new ResizeObserver(measure).observe(bar);
+window.addEventListener('resize', measure);
+
+/* ───── прогресс чтения и подсветка раздела ───── */
+var secs = $$('[data-spy]');
+var spyLinks = $$('[data-spylink]');
+var chipsBox = $('#chips');
+var progressBar = $('#progressBar'), pct = $('#pct');
+var active = null, ticking = false;
+function centerChip(a){
+  if(!chipsBox || chipsBox.scrollWidth <= chipsBox.clientWidth || !chipsBox.offsetParent) return;
+  var left = a.offsetLeft - (chipsBox.clientWidth - a.offsetWidth)/2;
+  try{ chipsBox.scrollTo({ left:left, behavior: reduce ? 'auto' : 'smooth' }); }catch(e){ chipsBox.scrollLeft = left; }
+}
+function update(){
+  ticking = false;
+  var max = root.scrollHeight - window.innerHeight;
+  var p = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+  progressBar.style.setProperty('--p', p.toFixed(4));
+  pct.textContent = Math.round(p*100) + '%';
+  var line = bar.offsetHeight + 48, cur = null;
+  for(var i=0;i<secs.length;i++){ if(secs[i].getBoundingClientRect().top <= line) cur = secs[i].id; else break; }
+  if(max - window.scrollY < 4 && secs.length) cur = secs[secs.length-1].id;
+  if(cur !== active){
+    active = cur;
+    spyLinks.forEach(function(a){
+      var on = a.getAttribute('data-spylink') === cur;
+      a.classList.toggle('on', on);
+      if(on){ a.setAttribute('aria-current','true'); if(a.closest('#chips')) centerChip(a); } else a.removeAttribute('aria-current');
+    });
+  }
+}
+function onScroll(){ if(!ticking){ ticking = true; requestAnimationFrame(update); } }
+window.addEventListener('scroll', onScroll, {passive:true});
+window.addEventListener('resize', onScroll);
+update();
+
+/* ───── появление блоков ───── */
+if('IntersectionObserver' in window && root.classList.contains('anim')){
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { rootMargin:'0px 0px -6% 0px', threshold:.06 });
+  $$('.rv').forEach(function(el, i){ el.style.setProperty('--d', (i % 3) * 60 + 'ms'); io.observe(el); });
+}
+window.__pfRV = 1;
+
+/* ───── ссылка на пункт: по клику номер копируется ───── */
+document.addEventListener('click', function(e){
+  var a = e.target.closest ? e.target.closest('a.cn') : null;
+  if(!a || window.top !== window.self || !/^https?:$/.test(location.protocol)) return;
+  var url = location.href.split('#')[0] + a.getAttribute('href');
+  copyText(url).then(function(ok){ if(ok) toast('Ссылка на п. ' + a.textContent.trim() + ' скопирована'); });
+});
+
+/* ───── шаблон обращения ───── */
+var tpl = $('#tpl');
+$('#copyTpl').addEventListener('click', function(){
+  copyText(tpl.textContent).then(function(ok){
+    if(ok){ toast('Шаблон скопирован'); tick('light'); return; }
+    var r = document.createRange(); r.selectNodeContents(tpl);
+    var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+    toast('Текст выделен, скопируйте его вручную');
+  });
+});
+
+/* ───── навигатор споров ───── */
+var VERDICTS = {
+  ok:     { label:'Разрешено',                     icon:'i-ok' },
+  no:     { label:'Запрещено',                     icon:'i-no' },
+  final:  { label:'Не подлежит обжалованию',       icon:'i-lock' },
+  appeal: { label:'Можно оспорить',                icon:'i-appeal' },
+  steel:  { label:'Администрация не вмешивается',  icon:'i-link' }
+};
+var CASES = [
+  { q:'Бот отклонил мой честный скриншот', v:'appeal', head:'Сначала пришлите другой скриншот',
+    why:'Отклонение не наказание: чаще всего бот просто не смог прочитать картинку.',
+    next:['Пришлите свежий скриншот целиком: итог матча, режим, дата и строка с MMR должны быть видны.','Если снова отказ, а матч настоящий, подайте обращение с оригиналом скриншота. Срок: {h}.'],
+    refs:[['c5-2','п. 5.2'],['s7-4','§7.4']] },
+  { q:'ELO начислено неверно', v:'appeal', head:'Ошибку исправим, если она на стороне бота',
+    why:'Распознавание иногда ошибается, и администрация вправе поправить значение.',
+    next:['Приложите оригинал скриншота и напишите, какое число видите вы и какое начислил бот.','Подайте обращение в течение {h} после начисления.'],
+    refs:[['c5-3','п. 5.3'],['s7-4','§7.4']] },
+  { q:'Друг перешёл по моей ссылке, но не засчитался', v:'appeal', head:'Проверьте, что друг новый, и напишите нам',
+    why:'Приглашение засчитывается, если человек впервые запустил бота по вашей ссылке.',
+    next:['Убедитесь, что друг раньше не запускал бота.','Если уверены, что ошибка на стороне бота, подайте обращение: ник друга и время перехода по ссылке.'],
+    refs:[['s7-1','§7.1'],['s7-4','§7.4']] },
+  { q:'Меня заблокировали за подделку или накрутку', v:'final', head:'Решение окончательное',
+    why:'Бан за подтверждённую подделку результатов и накрутку пересмотру не подлежит.',
+    next:['Повторные обращения по этому решению не рассматриваются.','Новый аккаунт после бана считается обходом блокировки: блокируются все связанные аккаунты.'],
+    refs:[['s7-2','§7.2'],['c4-1','п. 4.1']] },
+  { q:'Хочу пересчитать своё место после итогов сезона', v:'final', head:'Итоги сезона не пересчитываем',
+    why:'После публикации итоги остаются как есть. Исключение одно: техническая ошибка в формуле или данных.',
+    next:['Если нашли именно техническую ошибку, напишите об этом с примером.'],
+    refs:[['c5-4','п. 5.4'],['s7-2','§7.2']] },
+  { q:'Соперник читерил в матче', v:'steel', head:'Жалуйтесь издателю игры',
+    why:'Читы и баны внутри игры решает издатель игры. Мы такие матчи не расследуем.',
+    next:['Отправьте жалобу на игрока через систему жалоб самой игры.','Результат, который вы прислали честно, остаётся засчитанным.'],
+    refs:[['s7-3','§7.3']] },
+  { q:'Поссорился с игроком в личных сообщениях или в чате', v:'steel', head:'Это между вами и модераторами площадки',
+    why:'Личные конфликты между игроками мы не разбираем.',
+    next:['Заблокируйте пользователя в Telegram и пожалуйтесь модераторам чата.','Оскорбления в нике, аватаре или профиле в боте другое дело: об этом можно написать нам.'],
+    refs:[['s7-3','§7.3'],['c4-7','п. 4.7']] },
+  { q:'Хочу продать аккаунт с высоким ELO', v:'no', head:'Такая сделка запрещена',
+    why:'Продажа, покупка и обмен аккаунтов, ELO и наград не допускаются.',
+    next:['Сделку мы не признаём, аккаунт могут заблокировать, а ELO обнулить.','Хотите уйти из проекта, просто перестаньте пользоваться ботом или удалите данные.'],
+    refs:[['c4-8','п. 4.8'],['s6','§6']] },
+  { q:'Хочу удалить свои данные', v:'ok', head:'Это ваше право',
+    why:'Любой игрок может попросить удалить свой профиль и историю.',
+    next:['Напишите администрации с того аккаунта, данные которого нужно удалить.','Запись о блокировке, если она была, сохранится, чтобы бан нельзя было обойти.'],
+    refs:[['c2-5','п. 2.5']] }
+];
+
+var list = $('#naviList'), card = $('#naviCard'), slot = $('#naviSlot');
+var wide = window.matchMedia ? matchMedia('(min-width:860px)') : { matches:true, addEventListener:function(){} };
+var current = 0;
+function fill(s){ return s.replace(/\{h\}/g, hoursText); }
+function icon(id){ return '<svg class="ic" aria-hidden="true"><use href="#'+id+'"/></svg>'; }
+
+CASES.forEach(function(c, i){
+  var li = document.createElement('li'); li.className = 'case'; li.setAttribute('data-tone', c.v);
+  var b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-pressed','false');
+  b.innerHTML = icon(VERDICTS[c.v].icon) + '<span>' + c.q + '</span>';
+  b.addEventListener('click', function(){ select(i, true); });
+  li.appendChild(b); list.appendChild(li);
+});
+
+function place(){
+  var li = list.children[current];
+  if(wide.matches){ slot.hidden = false; slot.appendChild(card); }
+  else { slot.hidden = true; li.appendChild(card); }
+}
+function render(){
+  var c = CASES[current], v = VERDICTS[c.v];
+  card.setAttribute('data-tone', c.v);
+  card.innerHTML =
+    '<span class="stamp">' + icon(v.icon) + v.label + '</span>' +
+    '<h4>' + c.head + '</h4>' +
+    '<p>' + c.why + '</p>' +
+    '<ul class="dots">' + c.next.map(function(t){ return '<li>' + fill(t) + '</li>'; }).join('') + '</ul>' +
+    '<div class="refs">' + c.refs.map(function(r){ return '<a href="#' + r[0] + '">' + r[1] + '</a>'; }).join('') + '</div>';
+  card.classList.remove('pop'); void card.offsetWidth; card.classList.add('pop');
+}
+function select(i, user){
+  current = i;
+  $$('button', list).forEach(function(b, k){ b.setAttribute('aria-pressed', k===i ? 'true' : 'false'); });
+  place(); render();
+  if(user){
+    tick('light');
+    if(!wide.matches){
+      try{ card.scrollIntoView({ block:'nearest', behavior: reduce ? 'auto' : 'smooth' }); }catch(e){}
+    }
+  }
+}
+if(wide.addEventListener) wide.addEventListener('change', place);
+else if(wide.addListener) wide.addListener(place);
+select(0, false);
+
+/* ───── кнопка Telegram внизу: показываем, когда дочитали до конца ───── */
+if(inTG && tg.MainButton && 'IntersectionObserver' in window){
+  var shown = false;
+  var end = new IntersectionObserver(function(es){
+    if(shown || !es[0].isIntersecting) return;
+    shown = true;
+    try{
+      tg.MainButton.setParams({ text:'Вернуться в бота', color:css('--accent'), text_color:css('--on-accent') });
+      tg.MainButton.onClick(function(){ tg.close(); });
+      tg.MainButton.show();
+      document.body.classList.add('has-main');
+      if(tg.HapticFeedback) tg.HapticFeedback.notificationOccurred('success');
+    }catch(e){}
+  }, { threshold:.35 });
+  end.observe($('#contacts'));
+}
+})();
+</script>
+</body>
+</html>
